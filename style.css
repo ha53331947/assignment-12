@@ -1,0 +1,527 @@
+@font-face {
+    font-family: "haris";
+    src: url("Roboto_Condensed-Thin.ttf");
+}
+*{
+    margin:0px;
+    padding:0px;
+}
+
+
+.class1 a :focus{
+     color: #00662e;
+
+    }
+.class1 select{
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 18px;
+    cursor: pointer;
+    text-align: center;
+    margin-left: 0px;
+}
+.class1 select:hover{
+     color: #00662e;
+}
+.homepage img{
+    width:250px;
+    margin-left: 300px;
+    margin-top:40px;
+    border-right: 2px solid darkgray;
+}
+.class2 h1{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    color: #00662e;
+    margin-left: 300px;
+    margin-top: 100px;
+}
+.class2 p{
+     margin-left: 300px;
+     font-family: "haris";
+    src: url("Roboto_Condensed-Thin.ttf");
+    font-size: 20px;
+}
+.list1 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    padding-left:0px;
+    font-size: 19px;    
+    text-decoration: none;
+    margin-left: 600px;
+}
+.list2{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    padding-left: 0px;
+    margin-left: 10px;
+    font-size: 19px;    
+    text-decoration: none;
+}
+.list3{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    padding-left: 0px;
+    font-size: 19px;  
+    margin-left: 10px;  
+    text-decoration: none;
+}
+.list1:hover{
+    color: #00662e;
+}
+.list2:hover{
+    color: #00662e;
+}
+.list3:hover{
+    color: #00662e;
+}
+.class3 h1{
+     color: #00662e;
+     margin-left: 900px;
+     font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    margin-top: 200px;
+}
+.class3 pre{
+     margin-left: 900px;
+     font-family: "haris";
+    src: url("Roboto_Condensed-Thin.ttf");
+    font-size: 20px;
+}
+.homepage1{
+    border-bottom: 2px solid darkgray;
+}
+a{
+    color: black;
+}
+.class2 img{
+    width: 500px;
+    margin-left: 1100px;
+    margin-top: -500px;
+}
+.class3 img{
+    margin-left: 300px;
+    width: 500px;
+    margin-bottom: -600px;
+}
+.class4 img{
+    margin-top: 40px;
+    margin-left: 850px;
+    border-radius:300px;
+    width: 200px;
+
+}
+.class4 p{
+     border-top: 3px solid royalblue;
+     width: 50px;
+     margin-left: 930px;
+}
+.class4 h1{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    color: #00662e;
+    margin-left: 670px;
+    margin-top: 10px;
+    font-size: 50px;
+}
+.class4 pre{
+     margin-left: 650px;
+     font-family: "haris";
+    src: url("Roboto_Condensed-Thin.ttf");
+    font-size: 20px;
+    
+}
+.class4 h2{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    color: #00662e;
+    margin-left: 580px;
+    margin-top: 200px;
+    font-size: 50px;
+}
+.class1{
+    margin-top: -35px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-item1 img {
+  width: 300px;
+  height: 250px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  cursor: pointer;
+   transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.grid-item1 p {
+   font-size: 19px;
+   font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 600;
+   color: #333;
+   margin: 0;
+   width: 300px;
+}
+.grid-item2 img {
+  width: 300px;
+  height: 250px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  margin-left: 100px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.grid-item2 p {
+   font-size: 19px;
+   font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 600;
+   color: #333;
+   margin: 0;
+   margin-left: 100px;
+   width: 300px;
+}
+.grid-item3 img {
+  width: 250px;
+  height: 250px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  margin-left: 300px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.grid-item3 p {
+   font-size: 19px;
+   font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 600;
+   color: #333;
+   margin: 0;
+   margin-left: 260px;
+   width: 300px;
+}
+.grid-item4 img {
+  width: 250px;
+  height: 250px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  margin-left: 200px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.grid-item4 p {
+   font-size: 19px;
+   font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 600;
+   color: #333;
+   margin: 0;
+   margin-left: 170px;
+   width: 300px;
+}
+.grid-item5 img {
+  width: 220px;
+  height: 250px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  margin-left: 300px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.grid-item5 p {
+   font-size: 19px;
+   font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 600;
+   color: #333;
+   margin: 0;
+   margin-left: 260px;
+   width: 300px;
+}
+.grid-item1 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.grid-item2 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.grid-item3 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.grid-item4 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.grid-item5 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.aboutpage{
+    border-bottom: 2px solid darkgray;
+    
+}
+.class5 h1{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    color: #00662e;
+    font-size: 50px;
+    margin-left: 350px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-item1{
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.gallery-item1 img {
+  width: 250px;
+  display: block;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item1 img:hover {
+  transform: scale(1.05);
+}
+.gallery-item2 {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.gallery-item2 img {
+  width: 250px;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item2 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.gallery-item3 {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.gallery-item3 img {
+  width: 250px;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item3 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.gallery-item4{
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.gallery-item4 img {
+  width: 250px;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item4 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.gallery-item5{
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.gallery-item5 img {
+  width: 250px;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item5 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.gallery-item6{
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.gallery-item6 img {
+  width: 250px;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item6 img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.gallery {
+  display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.class6 form{
+    margin-left: 800px;
+}
+.class6 h1{
+    margin-left: 800px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+}
+.class6 label{
+    font-family: "haris";
+    src: url("Roboto_Condensed-Thin.ttf");
+}
+.class6 sup{
+    color: red;
+}
+.class6 input:hover{
+    border: 1px solid blue;
+}
+.class6 textarea:hover{
+    border: 1px solid blue;
+}
+.class6 button{
+    background-color: #00662e;
+    color: white;
+    width: 390px;
+    border: none;
+    height: 40px;
+}
+.class6 button:hover{
+    color: #00662e;
+    background-color: white;
+}
+.class6 {
+    border-bottom: 2px solid darkgray;
+}
+.class7 img{
+    width: 300px;
+    margin-left: 400px;
+    margin-top: 100px;
+}
+.class8 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: #00662e;
+    margin-left: 900px;
+    margin-top: -130px;
+}
+.class8 a{
+font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: green;
+    cursor: pointer;
+    text-decoration: none;
+    
+}
+.a2{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: green;
+    cursor: pointer;
+    text-decoration: none;
+}
+.p3{
+     font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: green;
+    cursor: pointer;
+}
+
+.class9{
+  font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: #00662e;
+    margin-left: 1400px;
+    margin-top: -100px;
+}   
+.p11{
+font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: green;
+    cursor: pointer;
+}
+.p12{
+font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: green;
+    cursor: pointer;
+}
+
+.p13{
+font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    color: green;
+    cursor: pointer;
+}
+.class10{
+    font-family: "haris";
+    src: url("Roboto_Condensed-Thin.ttf"); 
+    margin-left: 400px;
+    margin-top: 100px;
+}
+.class11{
+    margin-left: 1600px;
+    margin-top: -50px;
+    font-size: 15px;
+}
